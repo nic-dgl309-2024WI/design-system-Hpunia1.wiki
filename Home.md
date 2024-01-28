@@ -41,49 +41,46 @@ Welcome to the design-system-Hpunia1 wiki!
  
 # Content outline
 Universal content
-* Header:
+1. Header:
     * Logo and Navigation Links (Home, Product List, FAQ and Gift Certificates, Testimonials, Annette's Favourites, Contact, Photo Gallery)
     * Facebook and Instagram Icons
     * Seasonal Closure Notice
-* Footer:
+2. Footer:
     * Contact Information (Email: info@outbacknursery.ca, Address: 6016 Headquarters Road, Courtenay BC V9J 1M7)
     * About Us
     * Copyright Information
  
-###  Page Outline
-* Home Page:
-    * Welcome Message
-    * Seasonal Closure Information
-    * Featured Plants Section
-    * Gift Certificate Promotion
-    * Social Media Feed
-    * Call to Actions (Explore, Gift, Connect, Learn)
+### Home Page
+
+1. Welcome Message
+2. Seasonal Closure Information
+3. Featured Plants Section
+4. Gift Certificate Promotion
+5. Social Media Feed
+6. Call to Actions (Explore, Gift, Connect, Learn)
+### Product Page
+1. Fruit Trees
+2. Small Fruits
+3. Annuals & Perennials 
+4. Indoor Plants
+5. Japanese Maples
+6. Fertilizers & Soil
+7. Hedging
+8. Vegetables
+
+
+### Sales
+
+1. Prices
+2. Gift cards
+3. Promotions
  
- 
-*  Product Page:
-    * Fruit Trees
-    * Small Fruits
-    * Annuals & Perennials 
-    * Indoor Plants
-    * Japanese Maples
-    * Fertilizers & Soil
-    * Hedging
-    * Vegetables
-
-
-*  Sales:
-
-    * Prices
-    * Gift cards
-    * Promotions
- 
-*  Resources:
-
-    * Budget Friendly Gardening
-    * Gardening in the winter
-    * Gardening in changing climate
-    * Plants for pollinators
-    * Fruit tree pruning best practice
+###  Resources
+* Budget Friendly Gardening
+* Gardening in the winter
+* Gardening in changing climate
+* Plants for pollinators
+* Fruit tree pruning best practice
  
  
   
