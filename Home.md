@@ -45,8 +45,10 @@ Universal content
     * Logo and Navigation Links (Home, Product List, FAQ and Gift Certificates, Testimonials, Annette's Favourites, Contact, Photo Gallery)
     * Facebook and Instagram Icons
     * Seasonal Closure Notice
+    * Log In or Sign up
 2. Footer:
     * Contact Information (Email: info@outbacknursery.ca, Address: 6016 Headquarters Road, Courtenay BC V9J 1M7)
+    * FAQs
     * About Us
     * Copyright Information
  
@@ -56,8 +58,10 @@ Universal content
 2. Seasonal Closure Information
 3. Featured Plants Section
 4. Gift Certificate Promotion
-5. Social Media Feed
-6. Call to Actions (Explore, Gift, Connect, Learn)
+5. Blog
+6. Social Media Feed
+7. Call to Actions (Explore, Gift, Connect, Learn)
+8. Login
 ### Product Page
 1. Fruit Trees
 2. Small Fruits
@@ -67,6 +71,11 @@ Universal content
 6. Fertilizers & Soil
 7. Hedging
 8. Vegetables
+
+  ### Product Details
+* Plants Images
+* Info
+* Price
 
 
 ### Sales
@@ -81,6 +90,40 @@ Universal content
 * Gardening in changing climate
 * Plants for pollinators
 * Fruit tree pruning best practice
+
+
+### Learn
+1. Newsletter
+2. FAQs
+3. Gardening Lessons
+4. Blog
+5. Workshop
+   * Gardening Classes
+   * Planting Guide
+   * Plant Calendar
+
+### Gift Certificates
+1. Rules and Instructions
+2. Offer Details
+3. Green Certificates
+4. Gift Plants
+
+### About US
+1. Our History
+2. Our Team
+  * Images
+  * Description
+  * Designation
+3. Work Experience
+4. Testimonial
+  * Profile
+  * Text Description
+  * Designation
+
+### Contact US
+1. Contact Information
+2. Contact Form
+3. Maps
  
  
   
