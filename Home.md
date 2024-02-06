@@ -10,34 +10,29 @@ Welcome to the design-system-Hpunia1 wiki!
  * Enhance communication with customers through an FAQ section.
  
 ##  User personas
-### Nature Enthusiast Information:
- * Name: Alex Green
- * Age: 32
- * Occupation: Environmental Consultant
- * Interests: Gardening, Sustainable Living
+
+ ### Alex Green
+  An Environmental consultants who provide expert assessment and advisory services for their clients.
  
-### Gift Shopper Information:
- * Name: Emily Thompson
- * Age: 45
- * Occupation: Marketing Manager
- * Interests: Gift Shopping, Home Decor
+
+ ### Emily Thompson
+  An exterior designer that aims to create beautiful garden for the clients. 
  
-### Social Media Enthusiast** Information:
- * Name: Chris Instagrammer
- * Age: 28
- * Occupation: Social Media Influencer
- * Interests: Garden Aesthetics, Photography
+
+ ### Chris Grimmer
+  A social media influencer who provide information to people about plant through his vlogs on Youtube.
  
 ## Need statements
- * Alex needs a user-friendly website to explore a diverse range of plants and get gardening tips.
- * Emily is looking for a convenient way to purchase gift certificates during the nursery's winter closure.
- * Chris wants regular updates and visually appealing content for sharing on social media.
+ * Alex needs a way to user-friendly website so he can explore a diverse range of plants and give consultancy gardening tips.
+ * Emily need a way to explore more plants and trees so that she can get unique ideas for her projects.
+ * Chris needs a way to regularly updates and visually appealing content so that he can share it with his social media community.
  
 ## Call to actions
 * Explore Our Plant Collection - For Nature Enthusiast
 * Gift the Greenery - Purchase Gift Certificates Now
 * Connect with Nature - Follow Us on Facebook and Instagram
 * Learn and Grow - Check Out Our Gardening Tips in the FAQ Section
+* Boost online presence: Stay informed and inspired (blogpost)
  
 ##  Content outline
 ### Universal content
@@ -48,7 +43,6 @@ Welcome to the design-system-Hpunia1 wiki!
     * Log In or Sign up
 2. Footer:
     * Contact Information (Email: info@outbacknursery.ca, Address: 6016 Headquarters Road, Courtenay BC V9J 1M7)
-    * FAQs
     * About Us
     * Copyright Information
  
@@ -66,11 +60,10 @@ Welcome to the design-system-Hpunia1 wiki!
 1. Fruit Trees
 2. Small Fruits
 3. Annuals & Perennials 
-4. Indoor Plants
-5. Japanese Maples
-6. Fertilizers & Soil
-7. Hedging
-8. Vegetables
+4. Japanese Maples
+5. Fertilisers & Soil
+6. Hedging
+7. Vegetables
 
   ### Product Details
 * Plants Images
