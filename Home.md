@@ -2,14 +2,14 @@ Welcome to the design-system-Hpunia1 wiki!
 
 
 
- # Business goals
+ ##  Business goals
  * Provide a seamless online experience for customers.
  * Increase sales of gift certificates during the winter closure.
  * Promote engagement on social media platforms.
  * Educate customers about the variety of products available.
  * Enhance communication with customers through an FAQ section.
  
-# User personas
+##  User personas
 ### Nature Enthusiast Information:
  * Name: Alex Green
  * Age: 32
@@ -39,8 +39,8 @@ Welcome to the design-system-Hpunia1 wiki!
 * Connect with Nature - Follow Us on Facebook and Instagram
 * Learn and Grow - Check Out Our Gardening Tips in the FAQ Section
  
-# Content outline
-Universal content
+##  Content outline
+### Universal content
 1. Header:
     * Logo and Navigation Links (Home, Product List, FAQ and Gift Certificates, Testimonials, Annette's Favourites, Contact, Photo Gallery)
     * Facebook and Instagram Icons
