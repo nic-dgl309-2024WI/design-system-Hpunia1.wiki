@@ -37,7 +37,7 @@ Welcome to the design-system-Hpunia1 wiki!
 ##  Content outline
 ### Universal content
 1. Header:
-    * Logo and Navigation Links (Home, Product List, FAQ and Gift Certificates, Testimonials, Annette's Favourites, Contact, Photo Gallery)
+    * Logo and Navigation Links (Home, Product List, About us, Contact)
     * Facebook and Instagram Icons
     * Seasonal Closure Notice
     * Log In or Sign up
@@ -48,35 +48,21 @@ Welcome to the design-system-Hpunia1 wiki!
  
 ### Home Page
 
-1. Welcome Message
-2. Seasonal Closure Information
-3. Featured Plants Section
-4. Gift Certificate Promotion
-5. Blog
-6. Social Media Feed
-7. Call to Actions (Explore, Gift, Connect, Learn)
-8. Login
+1.Hero Image
+2. Welcome message
+3. Season closure
+4. Social media feeds
+5.
 ### Product Page
-1. Fruit Trees
-2. Small Fruits
-3. Annuals & Perennials 
-4. Japanese Maples
-5. Fertilisers & Soil
-6. Hedging
-7. Vegetables
+1. Products category (card: category name, category image
+2. Services (Card: Delivery, Consultancy)
+3. Offers ( Card: Gift Certificates, season plants)
 
   ### Product Details
 * Plants Images
 * Info
 * Price
 
-
-### Sales
-
-1. Prices
-2. Gift cards
-3. Promotions
- 
 ###  Resources
 * Budget Friendly Gardening
 * Gardening in the winter
@@ -90,16 +76,8 @@ Welcome to the design-system-Hpunia1 wiki!
 2. FAQs
 3. Gardening Lessons
 4. Blog
-5. Workshop
-   * Gardening Classes
-   * Planting Guide
-   * Plant Calendar
-
-### Gift Certificates
-1. Rules and Instructions
-2. Offer Details
-3. Green Certificates
-4. Gift Plants
+5. Workshop (Card: Gardening Classes, Planting Guide, Plant Calendar)
+  
 
 ### About US
 1. Our History
@@ -114,7 +92,7 @@ Welcome to the design-system-Hpunia1 wiki!
   * Designation
 
 ### Contact US
-1. Contact Information
+1. Contact Information and Timings
 2. Contact Form
 3. Maps
  
