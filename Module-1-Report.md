@@ -30,3 +30,5 @@ I've learned the essentials of laying the foundation for a website. Crafting a r
 
 ## What would you do differently?
 I've learned the importance of a clear content strategy and site map for websites. Also, I'll develop a content strategy that meets these needs and clearly conveys the site's offerings to clients in the simplest way. Before mapping out the site, I'll focus on ensuring that customers can reach any service with minimal clicks.
+
+## Was anything unclear in the instructions?
