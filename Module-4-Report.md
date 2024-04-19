@@ -17,6 +17,12 @@
 
 ## Revision
 
+* Added testimonial, contact, gift section.
+* Updated footer.
+* Added more images and content.
+* Change appearance of design-system.
+* Complete Outback Nursery webpage.
+
 ## Reflection
 
 Reflecting on this course, I've come to truly appreciate the importance of detail in coding, design consistency, and functionality. I've learned that adopting best practices and standards from the start not only streamlines development but also significantly enhances the final product's quality.
